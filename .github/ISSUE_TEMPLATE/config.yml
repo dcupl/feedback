@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private matters, security reports and production incidents
+    url: mailto:support@dcupl.com
+    about: Contract, billing, a production incident or a security report? Write to support@dcupl.com instead of opening a public issue.
+  - name: Documentation
+    url: https://docs.dcupl.com
+    about: Guides, the SDK and CLI reference, and the Console docs.

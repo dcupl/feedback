@@ -1,0 +1,55 @@
+name: Bug report
+description: Something in dcupl does not work as the docs describe.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Issues here are public: never paste API keys, tokens or customer data. Private matters go to support@dcupl.com.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - SDK (@dcupl/core, @dcupl/loader)
+        - CLI (@dcupl/cli)
+        - dcupl Console
+        - REST APIs
+        - Workflows
+        - Docs
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The package version (`npm ls @dcupl/core`, `dcupl --version`), or the date for the Console.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did
+      description: The steps, or a minimal code snippet or model that shows the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: The error message or the wrong result.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Node.js version, browser, operating system.
